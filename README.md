@@ -1,5 +1,3 @@
-# Benoit Lebegue
-
 **Portfolio: https://1k9m.github.io** gives each tool with how it works, one measured result and one known limitation.
 
 1. **cel-scanner** finds the episode and timestamp of a piece of animation art using CLIP retrieval over 13.3 M frames, ORB + RANSAC verification, and a refusal below 80 inliers. Top-1 verified on the held-out half: screenshots 25/25, painted cels 30/39, bare cels 20/59, and 0 false matches on 170 negatives. [cel.distonic.app](https://cel.distonic.app) (invite-only beta; reviewer code on the portfolio page)
